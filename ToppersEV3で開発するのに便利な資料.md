@@ -7,5 +7,5 @@ http://www.toppers.jp/ev3pf/EV3RT_CXX_API_Reference/index.html
 
 
 # 便利な機能
-* 見たい変数をprintしてくれる関数。
+* 見たい変数をprintしてくれる関数。<br>
 syslog(LOG_NOTICE, "文字", 見たい変数);
